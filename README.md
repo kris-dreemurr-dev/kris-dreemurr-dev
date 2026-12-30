@@ -1,12 +1,13 @@
 <h1 align="center">Hi, I'm Kris 👋</h1>
 <p align="center">
   <b>Systems Programmer · OSDev Enthusiast · Minecraft Network & Plugin Developer</b><br>
-  Daily driving <b>CachyOS Linux</b> 🐧 · Building bare-metal OSes & drivers in <b>C</b> ⚙️
+  Daily driving <b>CachyOS Linux</b> · Building bare-metal OSes & drivers in <b>C</b> ⚙️<br>
+   <b>RU / UA / ENG</b>
 </p>
 
 ---
 
-### 🛠️ Tech Stack
+### Tech Stack
 
 **Core Languages**
 ![C](https://img.shields.io/badge/C-Favorite-00599C?style=flat-square&logo=c&logoColor=white)
@@ -23,9 +24,9 @@
 
 ---
 
-### 🚀 Featured Projects
+### Featured Projects
 
-#### 🖥️ [overOS](https://github.com/kris-dreemurr-dev/overOS) / devOS — Custom x86-64 Operating System
+#### [overOS](https://github.com/kris-dreemurr-dev/overOS) / devOS — Custom x86-64 Operating System
 Bare-metal operating system written in **C** with custom **BIOS & UEFI bootloaders**. Tested on real hardware, capable of running **Minecraft Java Edition (26.3)** and a **Telegram client**, featuring self-written drivers:
 * **Intel Haswell (Gen7.5) iGPU** (`src/drivers/igpu.c`): Hardware 2D Blitter (BCS), full 3D pipeline (RCS) with custom Vertex/Pixel shaders, Z-buffer, GEM-like Buffer Objects (BO), GGTT memory management, and dynamic GT frequency scaling.
 * **USB Stack** (`src/drivers/usb/`): xHCI, EHCI, and USB Mass Storage (USB-MSC).
@@ -33,7 +34,7 @@ Bare-metal operating system written in **C** with custom **BIOS & UEFI bootloade
 * **Audio**: Intel HD Audio (`src/modules/audio_drv/audio_drv.c`).
 * **Firmware Modding**: Reverse engineering and modifying AMI Megatrends (2014) BIOS/UEFI firmware.
 
-#### 💾 Micro-DOS — 16-bit MS-DOS 5.00 & Windows 3.1x Reconstruction *(Coming Soon)*
+#### Micro-DOS — 16-bit MS-DOS 5.00 & Windows 3.1x Reconstruction *(Coming Soon)*
 From-scratch 16-bit Real Mode OS and graphical environment built with **Open Watcom C** & **NASM**, booting from FAT12 floppies and MBR/FAT16 hard drive images:
 * **DOS Core**: Custom bootloader, `IO.SYS` / `MICRODOS.SYS` kernel, split resident/transient `COMMAND.COM`, `CONFIG.SYS` / `AUTOEXEC.BAT`, `HIMEM.SYS`, `SMARTDRV.COM`, and classic `.COM`/`.EXE` utilities (`CHKDSK`, `MEM`, `EDIT`, `CUBE3D`, `RAMDUMP`).
 * **Windows 3.1x Environment**: `WIN.COM` loader, `WIN310.BIN` core, `VGA.DRV`, `SYSTEM.FON`, `.INI` / `REG.DAT` configuration, and 18+ standalone apps (`WINFILE`, `NOTEPAD`, `PBRUSH`, `WRITE`, `CONTROL`, `DRWATSON`, `CALC`, `SOL`, `MINES`, `REVERSI`, `CARDFILE`, `CHARMAP`, etc.).
@@ -45,5 +46,11 @@ Owner and lead developer of the **MossCraft** crossplay server:
 
 ---
 
-### 📫 Links & Contacts
-[![Telegram](https://img.shields.io/badge/MossCraft%20Server-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/Moss_Server)
+### Links & Contacts
+[![Telegram](https://img.shields.io/badge/Telegram-@kris__dreemurr__irl-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/kris_dreemurr_irl)
+![Discord](https://img.shields.io/badge/Discord-krisdreemurr__irl-5865F2?style=for-the-badge&logo=discord&logoColor=white)
+[![MossCraft](https://img.shields.io/badge/MossCraft%20Server-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/Moss_Server)
+
+* **Languages:** RU / UA / ENG
+* **Telegram:** [@kris_dreemurr_irl](https://t.me/kris_dreemurr_irl)
+* **Discord:** `krisdreemurr_irl`
